@@ -22,6 +22,10 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
+* `categories_id` references `categories` table
+* `reviews_id` references `reviews` table
+* `ratings_id` references `ratings` table
+
 ## Ingredients
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -41,7 +45,9 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-## My_Recipe_Journal
+* `recipes_id` references `recipes` table
+
+## My_Recipe_Board
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
@@ -51,15 +57,6 @@
 | updated_at      | datetime  | not null              |
 
 * `user_id` references `users` table
-
-## Recipe_List
-| column          | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary key |
-| myRecipeJournalId           | string    | not null, unique      |
-| recipeId     | int    | not null              |
-| created_at      | datetime  | not null              |
-| updated_at      | datetime  | not null              |
 
 ## Reviews
 | column          | data type | details               |
@@ -72,6 +69,7 @@
 | updated_at      | datetime  | not null              |
 
 * `user_id` references `users` table
+* `recipes_id` references `recipes` table
 
 ## Ratings
 | column          | data type | details               |
@@ -84,9 +82,11 @@
 | updated_at      | datetime  | not null              |
 
 * `user_id` references `users` table
+* `recipes_id` references `recipes` table
 
 ## Categories
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | name           | string    | not null, unique      |
+
