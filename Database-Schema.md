@@ -50,6 +50,8 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
+* `user_id` references `users` table
+
 ## Recipe_List
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -69,6 +71,8 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
+* `user_id` references `users` table
+
 ## Ratings
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -79,7 +83,9 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-## Reviews
+* `user_id` references `users` table
+
+## Categories
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
