@@ -31,11 +31,12 @@
 | amount    | string    | not null, unique      |
 | recipeId           | int    | not null              |
 
-## Ingredients
+## Instructions
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| name           | string    | not null, unique      |
-| measurement_unit     | string    | not null              |
-| amount    | string    | not null, unique      |
-| recipeId           | int    | not null              |
+| specification           | string    | not null, unique      |
+| listOrder     | string    | not null              |
+| recipeId    | int    | not null, unique      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
