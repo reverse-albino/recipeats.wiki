@@ -1,11 +1,41 @@
-## users
+## Users
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | username        | string    | not null, unique      |
 | hashed_password | string    | not null              |
-| email           | string    | not null, unique      |
-| first_name      | string    | not null              |
-| last_name       | string    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+
+## Recipes
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| title           | string    | not null, unique      |
+| ingredients     | string    | not null              |
+| instructions    | string    | not null, unique      |
+| image           | img    | not null              |
+| author          | string    | not null              |
+| ratingId        | int    | not null              |
+| reviewId       | int    | not null              |
+| categoryId      | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Ingredients
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
+| measurement_unit     | string    | not null              |
+| amount    | string    | not null, unique      |
+| recipeId           | int    | not null              |
+
+## Ingredients
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
+| measurement_unit     | string    | not null              |
+| amount    | string    | not null, unique      |
+| recipeId           | int    | not null              |
