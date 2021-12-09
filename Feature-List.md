@@ -6,7 +6,6 @@
   * Users can sign up, log in, and log out.
   * Users can use a demo log in to try the site.
   * Users can't use certain features without logging in (like adding recipes to a recipe board, reviewing a recipe and rating recipes).
-  * Logged in users are directed to their profile page which displays their recommended recipes (based on users reviews and interests), recipe  of the day (?), feed (random recipes/recipes they might like).
   * Logged out users are directed to a page displaying several popular recipes. (HOMEPAGE, '/')
 
 # 2. Recipe
@@ -40,3 +39,5 @@
 # Bonus
   ## 1. Searching Recipes
     * Any user can search for recipes by title or keywords
+  ## 2. Recommending Recipes
+    * Logged in users are directed to their profile page which displays their recommended recipes (based on users reviews and interests), recipe  of the day (?), feed (random recipes/recipes they might like).
