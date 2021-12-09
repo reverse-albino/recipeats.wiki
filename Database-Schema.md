@@ -40,3 +40,47 @@
 | recipeId    | int    | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+
+## My_Recipe_Journal
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Recipe_List
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| myRecipeJournalId           | string    | not null, unique      |
+| recipeId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Reviews
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| text           | string    | not null, unique      |
+| recipeId     | int    | not null              |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Ratings
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| value           | string    | not null, unique      |
+| recipeId     | int    | not null              |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Reviews
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
