@@ -17,6 +17,7 @@
   - [ ] The user is redirected to the home page so they know they have been logged in
   - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
 
+  ## Error Handling
   ***Error handling Complete***
   **User Story**
   As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
@@ -34,6 +35,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
   - [ ] When clicking this button/link the session ends and the user is logged out. 
   - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
 
+  ## Demo Login
   ***Demo Login Functionality Complete***
   **User Story**
   As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
@@ -42,6 +44,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
   - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
   - [ ] The user is redirected as if they successfully completed the Log In form.
 
+  ## Styling
   ***Auth Styling Complete***
   **User Story**
   As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
