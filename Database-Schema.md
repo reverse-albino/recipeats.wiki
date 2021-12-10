@@ -47,7 +47,7 @@
 
 * `recipes_id` references `recipes` table
 
-## My_Recipe_Board
+## Recipe_Board
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
