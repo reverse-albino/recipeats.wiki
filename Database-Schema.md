@@ -12,8 +12,6 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | title           | string    | not null, unique      |
-| ingredients     | string    | not null              |
-| instructions    | string    | not null, unique      |
 | image           | img    | not null              |
 | author          | string    | not null              |
 | ratingId        | int    | not null              |
@@ -34,6 +32,8 @@
 | measurement_unit     | string    | not null              |
 | amount    | string    | not null, unique      |
 | recipeId           | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
 ## Instructions
 | column          | data type | details               |
@@ -89,4 +89,6 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | name           | string    | not null, unique      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
