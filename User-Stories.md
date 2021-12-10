@@ -16,6 +16,7 @@
   - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
   - [ ] The user is redirected to the home page so they know they have been logged in
   - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
+  - [] A link is also displayed for users who don't have an account so they can sign up 
 
   ## Error Handling
   ***Error handling Complete***
@@ -52,3 +53,36 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
   **Acceptance Criteria**
   - [ ] Sign up and Login forms have been styled appropriately. 
 
+  ## Recipes
+
+  *** Viewing A List Of Recipes ('/')
+  ** User Story
+    As a user, I want to be able to view a list of recipes
+    - [] As a user, I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+    - [] As a logged in user, I want to be able to add a recipe to my board from this page
+      - [] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
+    - [] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
+    
+  *** Viewing A Recipe ('/recipe/:id')
+  ** User Story
+    - [] As a user, I would like to be able to see the specific recipe page, including a description, instructions, reviews, ratings
+
+  ## Leaving A Rating/Review ('/recipe/:id')
+  
+  ** As a logged in user, I want to be able to leave a rating/review for a recipe
+    - [] As a logged in user, I would like to add/remove a recipe to/from my board on the recipe page
+    - [] As a logged in user, I would like to be able to add/update/remove a rating or review
+    - [] As a logged out user, if I try to leave a rating or review, I will receive an error message stating that I need to be logged in to do so with a link to sign up if I don't already have an account
+    - [] As a logged in user, if there is an error in submitting my rating/review, I want to see an error message
+
+  ## Boards Page ('/boards')
+  
+  ** As a logged in user, I want to be able to view all my boards
+  ** As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
+  ** As a logged in user, I want to be able to remove boards
+  ** As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
+
+  ## Individual Board Page ('/boards/:id')
+
+  ** As a logged in user, I want to be able to view/remove all the recipes in the board
+  ** As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
