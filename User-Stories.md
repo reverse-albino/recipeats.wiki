@@ -26,3 +26,27 @@
       - [ ] (Sign Up) If the username already exists, the signup form fails
       - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
+  ***Logout Functionality Complete***
+    **User Story**
+As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
+      **Acceptance Criteria**
+        - [ ] A link/button appears in the navigation for Log Out (only when logged in)
+        - [ ] When clicking this button/link the session ends and the user is logged out. 
+        - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
+
+  ***Demo Login Functionality Complete***
+    **User Story**
+    As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
+    **Acceptance Criteria**
+      - [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+      - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+      - [ ] The user is redirected as if they successfully completed the Log In form.
+
+  ***Auth Styling Complete***
+    **User Story**
+    As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
+    **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
+    **Acceptance Criteria**
+      - [ ] Sign up and Login forms have been styled appropriately. 
+
+  ***
