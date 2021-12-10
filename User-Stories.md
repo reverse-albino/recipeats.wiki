@@ -10,7 +10,7 @@
   - [ ] The navigation bar now displays a 'log out' button so the user knows they are logged in
 
   ## Log In (User)
-  *** As a registered user, I want to be able to log into my account via a log-in form ***
+  * As a registered user, I want to be able to log into my account via a log-in form
   - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
   - [ ] When clicking the link/button the user is redirected to a login form. 
   - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
