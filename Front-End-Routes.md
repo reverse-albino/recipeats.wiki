@@ -4,12 +4,12 @@
     * GET /login
     * POST /login
 
-##/signup  
+## /signup  
 ### This page displays a signup form.
     * GET /signup
     * POST /signup
 
-##/
+## /
 ### This page displays the home page, which contains a nav bar and a recipe list - ordered by most popular recipes.
     * GET /
 
