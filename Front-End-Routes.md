@@ -1,6 +1,6 @@
 # User-facing Routes
 ## /login
-  This page displays a log in form
+### This page displays a log in form
     * GET /login
     * POST /login
 
