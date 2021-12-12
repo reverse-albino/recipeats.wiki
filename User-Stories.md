@@ -53,19 +53,23 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
   **Acceptance Criteria**
   - [ ] Sign up and Login forms have been styled appropriately. 
 
-  ## Recipes
+  ## Homepage ('/')
 
-  *** Viewing A List Of Recipes ('/')
   ** User Story
     As a user, I want to be able to view a list of recipes
     - [] As a user, I want to be able to click on a specific recipe and be redirected to that specific recipe's page
-    - [] As a logged in user, I want to be able to add a recipe to my board from this page
-      - [] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
-    - [] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
-    
-  *** Viewing A Recipe ('/recipe/:id')
+
+  ## Viewing All Recipes ('/recipes')
+  ** User Story
+    As a user, I want to be able to view a list of recipes in the database.
+    - [] As a user, I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+
+  ## Viewing A Recipe ('/recipe/:id')
   ** User Story
     - [] As a user, I would like to be able to see the specific recipe page, including a description, instructions, reviews, ratings
+    - [] As a logged in user, I want to be able to add a recipe to my board from this page
+    - [] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
+    - [] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
 
   ## Leaving A Rating/Review ('/recipe/:id')
   
