@@ -58,6 +58,19 @@
 
 * `user_id` references `users` table
 
+## Recipes_On_Boards (JOIN)
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| recipeId        | int       | not null, unique      |
+| boardId         | int       | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `recipe_id` references `recipe` table
+* `board_id` references `recipe_board` table
+
+
 ## Reviews
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
