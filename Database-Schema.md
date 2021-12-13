@@ -34,6 +34,8 @@
 | recipeId           | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+* `recipeId` references `Recipes` table
+
 
 ## Instructions
 | column          | data type | details               |
