@@ -12,7 +12,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | title           | string    | not null, unique      |
-| image           | img    | not null              |
+| image           | string    | not null              |
 | author          | string    | not null              |
 | ratingId        | int    | not null              |
 | reviewId       | int    | not null              |
