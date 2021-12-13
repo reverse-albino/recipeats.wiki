@@ -30,7 +30,7 @@
 | id              | integer   | not null, primary key |
 | name           | string    | not null, unique      |
 | measurementUnit     | string    | not null              |
-| amount    | string    | not null, unique      |
+| amount    | string    | not null     |
 | recipeId           | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
