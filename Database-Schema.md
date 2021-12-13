@@ -42,12 +42,12 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | specification           | string    | not null, unique      |
-| listOrder     | string    | not null              |
+| listOrder     | int    | not null              |
 | recipeId    | int    | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `recipes_id` references `recipes` table
+* `recipeId` references `Recipes` table
 
 ## Recipe_Board
 | column          | data type | details               |
