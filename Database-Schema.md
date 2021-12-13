@@ -20,9 +20,9 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `categoriesId` references `categories` table
-* `reviewsId` references `reviews` table
-* `ratingsId` references `ratings` table
+* `categorieId` references `Categories` table
+* `reviewId` references `Reviews` table
+* `ratingId` references `Ratings` table
 
 ## Ingredients
 | column          | data type | details               |
@@ -49,16 +49,16 @@
 
 * `recipeId` references `Recipes` table
 
-## Recipe_Board
+## Boards
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| name           | string    | not null, unique      |
+| name           | string    | not null      |
 | userId     | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `user_id` references `users` table
+* `userId` references `Users` table
 
 ## Recipes_On_Boards (JOIN)
 | column          | data type | details               |
