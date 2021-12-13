@@ -90,14 +90,14 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| value           | string    | not null, unique      |
+| value           | string    | not null      |
 | recipeId     | int    | not null              |
 | userId     | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `user_id` references `users` table
-* `recipes_id` references `recipes` table
+* `userId` references `Users` table
+* `recipeId` references `Recipes` table
 
 ## Categories
 | column          | data type | details               |
