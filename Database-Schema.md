@@ -3,7 +3,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | username        | string    | not null, unique      |
-| hashed_password | string    | not null              |
+| hashedPassword | string    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
@@ -20,16 +20,16 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `categories_id` references `categories` table
-* `reviews_id` references `reviews` table
-* `ratings_id` references `ratings` table
+* `categoriesId` references `categories` table
+* `reviewsId` references `reviews` table
+* `ratingsId` references `ratings` table
 
 ## Ingredients
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | name           | string    | not null, unique      |
-| measurement_unit     | string    | not null              |
+| measurementUnit     | string    | not null              |
 | amount    | string    | not null, unique      |
 | recipeId           | int    | not null              |
 | created_at      | datetime  | not null              |
