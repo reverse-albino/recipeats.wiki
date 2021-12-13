@@ -90,7 +90,7 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| value           | string    | not null      |
+| value           | int    | not null      |
 | recipeId     | int    | not null              |
 | userId     | int    | not null              |
 | created_at      | datetime  | not null              |
