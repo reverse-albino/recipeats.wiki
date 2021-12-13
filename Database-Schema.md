@@ -14,15 +14,11 @@
 | title           | string    | not null      |
 | image           | string    | not null              |
 | author          | string    | not null              |
-| ratingId        | int    | not null              |
-| reviewId       | int    | not null              |
 | categoryId      | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
 * `categoryId` references `Categories` table
-* `reviewId` references `Reviews` table
-* `ratingId` references `Ratings` table
 
 ## Ingredients
 | column          | data type | details               |
