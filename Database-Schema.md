@@ -11,7 +11,7 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| title           | string    | not null, unique      |
+| title           | string    | not null      |
 | image           | string    | not null              |
 | author          | string    | not null              |
 | ratingId        | int    | not null              |
