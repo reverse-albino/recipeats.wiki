@@ -60,31 +60,31 @@
 
 * `userId` references `Users` table
 
-## Recipes_On_Boards (JOIN)
+## RecipesOnBoards (JOIN)
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| recipeId        | int       | not null, unique      |
+| recipeId        | int       | not null      |
 | boardId         | int       | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `recipe_id` references `recipe` table
-* `board_id` references `recipe_board` table
+* `recipeId` references `Recipes` table
+* `boardId` references `Boards` table
 
 
 ## Reviews
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| text           | string    | not null, unique      |
-| recipeId     | int    | not null              |
+| reviewText      | string    | not null              |
+| recipeId     | int    | not null                    |
 | userId     | int    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `user_id` references `users` table
-* `recipes_id` references `recipes` table
+* `userId` references `Users` table
+* `recipeId` references `Recipes` table
 
 ## Ratings
 | column          | data type | details               |
