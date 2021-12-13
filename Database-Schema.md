@@ -20,7 +20,7 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* `categorieId` references `Categories` table
+* `categoryId` references `Categories` table
 * `reviewId` references `Reviews` table
 * `ratingId` references `Ratings` table
 
