@@ -38,7 +38,6 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | specification           | string    | not null, unique      |
-| listOrder     | int    | not null              |
 | recipeId    | int    | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
