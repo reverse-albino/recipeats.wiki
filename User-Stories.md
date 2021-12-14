@@ -55,10 +55,10 @@
 
   ## Leaving A Rating/Review ('/recipe/:id')
    * As a logged in user, I want to be able to leave a rating/review for a recipe
-    - [ ] I would like to add/remove a recipe to/from my board on the recipe page when logged in
-    - [ ] I would like to be able to add/update/remove a rating or review when logged in
-    - [ ] If I try to leave a rating or review and I am logged out, I will receive an error message stating that I need to be logged in to do so with a link to sign up if I don't already have an account
-    - [ ] If I am logged out and there is an error in submitting my rating/review, I want to see an error message
+  - [ ] I would like to add/remove a recipe to/from my board on the recipe page when logged in
+  - [ ] I would like to be able to add/update/remove a rating or review when logged in
+  - [ ] If I try to leave a rating or review and I am logged out, I will receive an error message stating that I need to be logged in to do so with a link to sign up if I don't already have an account
+  - [ ] If I am logged out and there is an error in submitting my rating/review, I want to see an error message
 
   ## Boards Page ('/boards')
   
