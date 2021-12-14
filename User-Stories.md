@@ -41,17 +41,17 @@
 
   ## Homepage ('/')
   * As a user, I want to be able to view a list of recipes
-    - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+  - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
 
   ## Viewing All Recipes ('/recipes')
   * As a user, I want to be able to view a list of recipes in the database.
-    - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+  - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
 
   ## Viewing A Recipe ('/recipe/:id')
   * As a user, I would like to be able to see the specific recipe page, including a description, instructions, reviews, ratings, and add a recipe to my board
-    - [ ] When I click on a recipe, it will bring me to the specific recipe page that has description, instructions, reviews, and ratings
-    - [ ] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
-    - [ ] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
+  - [ ] When I click on a recipe, it will bring me to the specific recipe page that has description, instructions, reviews, and ratings
+  - [ ] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
+  - [ ] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
 
   ## Leaving A Rating/Review ('/recipe/:id')
    * As a logged in user, I want to be able to leave a rating/review for a recipe
