@@ -46,37 +46,48 @@
 
   ## Styling
   * As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-  - [ ] Sign up and Login forms have been styled appropriately. 
+
+       - [ ] Sign up and Login forms have been styled appropriately. 
+
 
   ## Homepage ('/')
   * As a user, I want to be able to view a list of recipes
-  - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+
+       - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+
 
   ## Viewing All Recipes ('/recipes')
   * As a user, I want to be able to view a list of recipes in the database.
-  - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+
+       - [ ] I want to be able to click on a specific recipe and be redirected to that specific recipe's page
+
 
   ## Viewing A Recipe ('/recipe/:id')
   * As a user, I would like to be able to see the specific recipe page, including a description, instructions, reviews, ratings, and add a recipe to my board
-  - [ ] When I click on a recipe, it will bring me to the specific recipe page that has description, instructions, reviews, and ratings
-  - [ ] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
-  - [ ] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
+
+       - [ ] When I click on a recipe, it will bring me to the specific recipe page that has description, instructions, reviews, and ratings
+       - [ ] When I press the button to add to a board, all my current boards will appear in a dropdown menu, where I can select which board to add it to and I will not be redirected. There will also be an option to create a new board, which will redirect me to the board page. This is also the only option that will appear if I have no boards
+       - [ ] As a logged out user, if I try to add a recipe to my board, I want to be redirected to the log in page
+
 
   ## Leaving A Rating/Review ('/recipe/:id')
    * As a logged in user, I want to be able to leave a rating/review for a recipe
-  - [ ] I would like to add/remove a recipe to/from my board on the recipe page when logged in
-  - [ ] I would like to be able to add/update/remove a rating or review when logged in
-  - [ ] If I try to leave a rating or review and I am logged out, I will receive an error message stating that I need to be logged in to do so with a link to sign up if I don't already have an account
-  - [ ] If I am logged out and there is an error in submitting my rating/review, I want to see an error message
+
+       - [ ] I would like to add/remove a recipe to/from my board on the recipe page when logged in
+       - [ ] I would like to be able to add/update/remove a rating or review when logged in
+       - [ ] If I try to leave a rating or review and I am logged out, I will receive an error message stating that I need to be logged in to do so with a link to sign up if I don't already have an account
+       - [ ] If I am logged out and there is an error in submitting my rating/review, I want to see an error message
+
 
   ## Boards Page ('/boards')
   
-  - [ ] As a logged in user, I want to be able to view all my boards
-  - [ ] As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
-  - [ ] As a logged in user, I want to be able to remove boards
-  - [ ] As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
+       - [ ] As a logged in user, I want to be able to view all my boards
+       - [ ] As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
+       - [ ] As a logged in user, I want to be able to remove boards
+       - [ ] As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
+
 
   ## Individual Board Page ('/boards/:id')
 
-  - [ ] As a logged in user, I want to be able to view/remove all the recipes in the board
-  - [ ] As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
+       - [ ] As a logged in user, I want to be able to view/remove all the recipes in the board
+       - [ ] As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
