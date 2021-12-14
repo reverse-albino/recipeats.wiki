@@ -81,6 +81,7 @@
 
   ## Boards Page ('/boards')
   * ADD USER STORY HERE
+
        - [ ] As a logged in user, I want to be able to view all my boards
        - [ ] As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
        - [ ] As a logged in user, I want to be able to remove boards
@@ -89,5 +90,6 @@
 
   ## Individual Board Page ('/boards/:id')
   * ADD USER STORY HERE
+
        - [ ] As a logged in user, I want to be able to view/remove all the recipes in the board
        - [ ] As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
