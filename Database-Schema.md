@@ -37,8 +37,8 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| specification           | string    | not null, unique      |
-| recipeId    | int    | not null, unique      |
+| specification           | string    | not null      |
+| recipeId    | int    | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
