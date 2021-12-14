@@ -62,12 +62,12 @@
 
   ## Boards Page ('/boards')
   
-  ** As a logged in user, I want to be able to view all my boards
-  ** As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
-  ** As a logged in user, I want to be able to remove boards
-  ** As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
+  - [ ] As a logged in user, I want to be able to view all my boards
+  - [ ] As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
+  - [ ] As a logged in user, I want to be able to remove boards
+  - [ ] As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
 
   ## Individual Board Page ('/boards/:id')
 
-  ** As a logged in user, I want to be able to view/remove all the recipes in the board
-  ** As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
+  - [ ] As a logged in user, I want to be able to view/remove all the recipes in the board
+  - [ ] As a logged in user, if I click on a recipe in my board page, I want to be redirected to the individual recipe page
